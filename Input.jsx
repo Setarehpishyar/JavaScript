@@ -6,7 +6,7 @@ const Input = () => {
             <div className="container-subscribe">
                 <div className="headline-subscribe">
                     <img className="bells" src="images/bells.svg" alt=""/>
-                    <h4> Subscribe to our newsletter to stay informed about latest updates</h4>
+                    <h4> Subscribe to our newsletter to stay tuned about latest updates</h4>
                     <p>Subscribe to our
                         newsletter </p>
          
