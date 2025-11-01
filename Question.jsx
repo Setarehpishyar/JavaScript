@@ -26,7 +26,7 @@ const Question = () => {
                 <div className="left-column">
                     <div className="headline-question">
                         <h2 id="question-title">Any questions? <br />Check out the FAQs</h2>
-                        <p> Still have unanswered questions and need to get in touch?</p>
+                        <p> Still have unanswered QUESTIONS and need to get in touch?</p>
                     </div>
                 </div>
                 <div id="FAQ">

@@ -34,7 +34,7 @@ const Three = () => {
                 <div className="three-text1">
                <h2> Step 3. Transfers to people from your<br /> contact list </h2>
                <p>Proin volutpat mollis egestas. Nam luctus facilisis ultrices.<br />
-                Pellentesque volutpat ligula est. Mattis fermentum, at nec
+                Pellentesque volutpat ligula est. Mattis fermentum, at nec Nima and Setareh
                 lacus.</p>
                 </div>
             </div>
